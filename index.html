@@ -23,26 +23,26 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <!-- font del brand ospitati qui (solo alfabeto latino): nessuna richiesta a Google, quindi nessun IP inviato a terzi -->
-<link rel="preload" as="font" type="font/woff2" href="fonts/plus-jakarta-sans-latin.woff2" crossorigin>
-<link rel="preload" as="font" type="font/woff2" href="fonts/instrument-sans-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/archivo-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/atkinson-hyperlegible-next-latin.woff2" crossorigin>
 <link rel="preload" as="image" href="alez-tech-logo-orizzontale-sfondi-scuri.png">
 <style>
 /* Alez Tech, pagina dei link (links.aleztech.it). Stessa grafica del nuovo aleztech.it: riquadri scuri con bordo
    sottile, pulsante WhatsApp ciano, evidenziatore ciano, ombre neutre, icone dello stesso set (Lucide).
    Telefono: una colonna. Da 960 px: due colonne, presentazione ferma a sinistra e link a destra.
    Un file solo con i suoi font: niente librerie, niente servizi esterni, niente cookie, niente statistiche. */
-@font-face{font-family:"Plus Jakarta Sans";src:url(fonts/plus-jakarta-sans-latin.woff2) format("woff2");font-weight:500 800;font-style:normal;font-display:swap}
-@font-face{font-family:"Instrument Sans";src:url(fonts/instrument-sans-latin.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
-@font-face{font-family:"PJS Fallback";src:local("Arial");font-weight:100 900;size-adjust:101.8%;ascent-override:102.2%;descent-override:21.6%;line-gap-override:0%}
-@font-face{font-family:"IS Fallback";src:local("Arial");font-weight:100 900;size-adjust:102.1%;ascent-override:95%;descent-override:24.5%;line-gap-override:0%}
+@font-face{font-family:"Archivo";src:url(fonts/archivo-latin.woff2) format("woff2");font-weight:500 800;font-stretch:100% 125%;font-style:normal;font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible Next";src:url(fonts/atkinson-hyperlegible-next-latin.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:"AR Fallback";src:local("Arial");font-weight:100 900;size-adjust:104%}
+@font-face{font-family:"AH Fallback";src:local("Arial");font-weight:100 900;size-adjust:100.5%}
 :root{
   --notte:#0B0F19; --notte-2:#111827; --notte-3:#151D2E;
   --latte:#F1F5F9; --chiaro:#CBD5E1; --nebbia:#94A3B8;
   --indaco-l:#818CF8; --lavanda:#A5B4FC; --ciano:#38BDF8; --wa:#25D366;
   --line:rgba(255,255,255,.08); --line-2:rgba(148,163,184,.18);
   --r:24px;
-  --f-d:"Plus Jakarta Sans","PJS Fallback",system-ui,sans-serif;
-  --f-t:"Instrument Sans","IS Fallback",system-ui,sans-serif;
+  --f-d:"Archivo","AR Fallback",system-ui,sans-serif;
+  --f-t:"Atkinson Hyperlegible Next","AH Fallback",system-ui,sans-serif;
   --ease:cubic-bezier(.2,0,0,1);
   --out:cubic-bezier(.22,1,.36,1);
   color-scheme:dark;
@@ -51,7 +51,7 @@
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--notte)}
 body{margin:0;min-height:100svh;background:var(--notte);color:var(--latte);font:400 16px/1.55 var(--f-t);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 h1,h2,p{margin:0}
-h1,h2{font-family:var(--f-d);text-wrap:balance}
+h1,h2{font-family:var(--f-d);font-stretch:118%;text-wrap:balance}
 p{text-wrap:pretty}
 ul{margin:0;padding:0;list-style:none}
 img{display:block;max-width:100%}
@@ -94,7 +94,7 @@ a,button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .hero{display:grid;gap:18px;padding:26px 22px 22px;background:radial-gradient(120% 80% at 0% 0%,rgba(79,70,229,.24),transparent 62%),var(--notte-2)}
 @media (min-width:960px){.hero{gap:20px;padding:34px 32px 30px}}
 .kicker{font:600 13px/1.4 var(--f-t);letter-spacing:.08em;text-transform:uppercase;color:var(--ciano)}
-h1{margin-top:-6px;font:800 46px/.98 var(--f-d);letter-spacing:-.04em}
+h1{margin-top:-6px;font:800 46px/.98 var(--f-d);font-stretch:118%;letter-spacing:-.04em}
 @media (max-width:359.98px){h1{font-size:40px}}
 @media (min-width:960px){h1{font-size:58px}}
 .hl{display:inline-block;white-space:nowrap;padding:0 .07em;margin-left:-.02em;background:linear-gradient(var(--ciano),var(--ciano)) no-repeat 0 .12em / 100% calc(100% - .14em);color:var(--notte)}
